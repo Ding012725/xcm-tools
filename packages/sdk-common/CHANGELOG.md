@@ -1,5 +1,12 @@
 # Changelog
 
+## [14.7.2](https://github.com/paraspell/xcm-tools/compare/sdk-common-v14.7.1...sdk-common-v14.7.2) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **sdk-common:** Synchronize main versions
+
 ## [14.7.1](https://github.com/paraspell/xcm-tools/compare/sdk-common-v14.7.0...sdk-common-v14.7.1) (2026-12-25)
 
 

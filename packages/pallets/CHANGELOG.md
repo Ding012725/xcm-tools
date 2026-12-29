@@ -1,5 +1,12 @@
 # Changelog
 
+## [14.7.2](https://github.com/paraspell/xcm-tools/compare/pallets-v14.7.1...pallets-v14.7.2) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **pallets:** Synchronize main versions
+
 ## [14.7.1](https://github.com/paraspell/xcm-tools/compare/pallets-v14.7.0...pallets-v14.7.1) (2026-12-25)
 
 

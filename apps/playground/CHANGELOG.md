@@ -1,5 +1,12 @@
 # Changelog
 
+## [14.7.2](https://github.com/paraspell/xcm-tools/compare/playground-v14.7.1...playground-v14.7.2) (2026-12-29)
+
+
+### Miscellaneous Chores
+
+* **playground:** Synchronize main versions
+
 ## [14.7.1](https://github.com/paraspell/xcm-tools/compare/playground-v14.7.0...playground-v14.7.1) (2026-12-25)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [14.7.2](https://github.com/paraspell/xcm-tools/compare/evm-snowbridge-v14.7.1...evm-snowbridge-v14.7.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* **evm-snowbridge:** Fix unsupported networks built as mainnet transfers 🔧 ([cd4293a](https://github.com/paraspell/xcm-tools/commit/cd4293a5ca0e9b35f01c5ec0ffb022200c0fa054)), refs [#2318](https://github.com/paraspell/xcm-tools/issues/2318)
+
 ## [14.7.1](https://github.com/paraspell/xcm-tools/compare/evm-snowbridge-v14.7.0...evm-snowbridge-v14.7.1) (2026-12-25)
 
 
